@@ -4,6 +4,8 @@ English | [简体中文](README.zh-CN.md)
 
 DSH plugin that shows a usage pill for the **currently selected model** in the stats row under the conversation input — GLM Coding Plan shows the used percentage per quota window (same as the z.ai console), DeepSeek shows the open-platform balance. Click the pill for details: per-window usage with reset times, plan & renewal, per-model usage.
 
+**Compatibility**: `engines.dsh` `>=0.2.0-rc.0 <0.3.0`; verified against dsh `0.2.1-rc.3` (Desktop runtime and source tag).
+
 ## Install
 
 **Option 1 — let the AI do it.** Copy this into a DSH session (replace the path with your plugin directory):
