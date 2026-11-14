@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 DSH plugin that shows a usage pill for the **currently selected model** in the stats row under the conversation input — GLM Coding Plan shows the used percentage per quota window (same as the z.ai console), DeepSeek shows the open-platform balance. Click the pill for details: per-window usage with reset times, plan & renewal, per-model usage.
 
-**Compatibility**: `engines.dsh` `>=0.2.0-rc.0 <0.3.0`; verified against dsh `0.2.2-rc.2` (Desktop runtime) and `0.2.1-rc.3`. Since dsh 0.2.2-alpha.2 removed `useAnchoredPosition` from `@deepseek-ai/dsh-client-ui-primitives`, dialogs are positioned with CSS Anchor Positioning (`anchor-name` / `position-anchor` / `anchor()`), the same mechanism the official composer model menu uses.
+**Compatibility**: `engines.dsh` `>=0.2.0-rc.0 <0.3.0`; verified against dsh `0.2.2-rc.3` (Desktop runtime), `0.2.2-rc.2`, and `0.2.1-rc.3`. Since dsh 0.2.2-alpha.2 removed `useAnchoredPosition` from `@deepseek-ai/dsh-client-ui-primitives`, dialogs are positioned with CSS Anchor Positioning (`anchor-name` / `position-anchor` / `anchor()`), the same mechanism the official composer model menu uses.
 
 ## Install
 

@@ -38,3 +38,9 @@ Thumbs.db
 # Misc caches
 .cache/
 *.tsbuildinfo
+
+# Local pnpm store (created when the global store cannot hard-link)
+.pnpm-store/
+
+# Agent scratch dirs
+.tmp-*/
