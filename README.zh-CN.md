@@ -4,7 +4,7 @@
 
 DSH 插件:在会话输入框下方的统计行显示**当前所选用模型**的用量 pill —— GLM Coding Plan 显示各窗口已用百分比(与 z.ai 官网口径一致),DeepSeek 显示开放平台余额。点击 pill 弹出详情:各窗口用量与重置时间、套餐与续费、按模型用量。
 
-**兼容性**:`engines.dsh` 为 `>=0.2.0-rc.0 <0.3.0`;已针对 dsh `0.2.1-rc.3`(桌面运行时与源码 tag)验证。
+**兼容性**:`engines.dsh` 为 `>=0.2.0-rc.0 <0.3.0`;已针对 dsh `0.2.2-rc.2`(桌面运行时)与 `0.2.1-rc.3` 验证。dsh 自 0.2.2-alpha.2 起移除了 `@deepseek-ai/dsh-client-ui-primitives` 的 `useAnchoredPosition`,弹窗改用 CSS 锚点定位(`anchor-name` / `position-anchor` / `anchor()`),与官方 composer 模型菜单同机制。
 
 ## 安装
 

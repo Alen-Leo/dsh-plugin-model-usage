@@ -19,7 +19,7 @@ const requireStub = (spec) => {
 		case "react": return reactStub;
 		case "react-dom": return { createPortal: () => null };
 		case "@deepseek-ai/dsh-client-ui-primitives":
-			return { useAnchoredPosition: () => null, useDismissOnOutsidePointer: () => {}, IconRefreshOutlineRegular: () => null };
+			return { useDismissOnOutsidePointer: () => {}, IconRefreshOutlineRegular: () => null };
 		case "@deepseek-ai/dsh-client-store":
 			return { createSnapshotStore: (initial) => {
 				let value = initial;
