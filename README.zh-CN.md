@@ -45,7 +45,7 @@ install_bundle  target=<绝对路径>/dsh-plugin-model-usage
 ```yaml
 - id: model-usage
   config:
-    refreshMinutes: 10          # 轮询间隔(分钟),>=1
+    refreshMinutes: 10          # 轮询间隔(分钟),>=0.5(0.5 即 30 秒)
     sources:                    # 用量源,源名自定
       glm-cn:
         kind: zhipu-cn          # zai | zhipu-cn | deepseek

@@ -45,7 +45,7 @@ Config lives in the profile's `~/.dsh/profiles/<name>/cordis.patch.yml` (`<name>
 ```yaml
 - id: model-usage
   config:
-    refreshMinutes: 10          # poll interval in minutes, >=1
+    refreshMinutes: 10          # poll interval in minutes, >=0.5 (0.5 = 30s)
     sources:                    # usage sources; names are yours
       glm-cn:
         kind: zhipu-cn          # zai | zhipu-cn | deepseek
