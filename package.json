@@ -1,17 +1,20 @@
 {
   "name": "dsh-plugin-model-usage",
   "description": "Show the selected model's remaining usage beside the composer stats (GLM Coding Plan windows / DeepSeek balance)",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "type": "module",
   "main": "lib/index.js",
+  "icon": "./icon.svg",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
     "./package.json": "./package.json",
     "./cordis.patch.yml": "./cordis.patch.yml"
   },
   "files": [
     "cordis.patch.yml",
+    "icon.svg",
     "lib/index.js",
     "lib/client.js",
     "README.md",
