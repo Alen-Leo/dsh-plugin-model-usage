@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-model-usage",
   "description": "Show the selected model's remaining usage beside the composer stats (GLM Coding Plan windows / DeepSeek balance)",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "type": "module",
   "main": "lib/index.js",
   "icon": "./icon.svg",
@@ -21,6 +21,17 @@
     "README.zh-CN.md"
   ],
   "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "model-usage",
+    "usage",
+    "quota",
+    "coding-plan",
+    "deepseek",
+    "balance"
+  ],
   "engines": {
     "dsh": ">=0.2.0-rc.0 <0.3.0"
   },
